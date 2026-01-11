@@ -1,5 +1,3 @@
-# Ola-Ride-Insights
-using MySQL, Python, Excel, Streamlit, PowerBI
 # 🚖 Ola Ride Insights – End-to-End Data Analytics Project
 
 ## 📌 Project Overview
